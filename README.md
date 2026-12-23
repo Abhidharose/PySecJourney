@@ -19,3 +19,15 @@ This repository documents my progress in Python programming, problem-solving, ne
 - Develop practical cybersecurity projects.
 
 - Maintain a record of my continuous learning journey.
+
+ 
+
+## 💡 What You Will Find Here
+```
+- Python programming examples
+- Concept-wise learning notes
+- Hands-on coding exercises
+- Problem-solving practice
+- Networking experiments
+- Cybersecurity automation scripts
+- Practical security projects
