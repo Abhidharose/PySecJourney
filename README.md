@@ -31,3 +31,30 @@ This repository documents my progress in Python programming, problem-solving, ne
 - Networking experiments
 - Cybersecurity automation scripts
 - Practical security projects
+```
+## 🎯 My Learning Approach
+```
+1. Understand the concept.
+2. Study the syntax and fundamentals.
+3. Implement programs independently.
+4. Practise with exercises.
+5. Document important concepts.
+6. Test and debug the code.
+7. Commit and push completed work to GitHub.
+```
+
+## 👩‍💻 About Me
+
+**Abhidha Rose**
+
+Aspiring cybersecurity enthusiast exploring
+Python programming, networking, and security.
+```
+- GitHub: https://github.com/Abhidharose
+- LinkedIn: https://www.linkedin.com/in/abhidha-rose/
+
+---
+```
+⭐ Learning one concept at a time and building
+something meaningful along the way.
+
